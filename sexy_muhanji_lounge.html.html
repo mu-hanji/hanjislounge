@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sexy Muhanji Lounge</title>
+<style>
+    body {
+        background-color: #0d0d1a;
+        color: #00ffff;
+        font-family: 'Courier New', monospace;
+        text-align: center;
+        margin: 0;
+        padding: 0;
+    }
+    header {
+        padding: 20px;
+        background: linear-gradient(90deg, #0ff, #f0f);
+        font-size: 2em;
+        font-weight: bold;
+        text-shadow: 0 0 10px #ff00ff;
+    }
+    nav a {
+        color: #ff66ff;
+        margin: 10px;
+        text-decoration: none;
+        font-weight: bold;
+    }
+    nav a:hover {
+        color: #00ffea;
+        text-shadow: 0 0 10px #0ff;
+    }
+    section {
+        padding: 20px;
+    }
+    .game {
+        background-color: #1a1a2e;
+        border: 2px solid #00ffff;
+        padding: 10px;
+        margin: 10px;
+        display: inline-block;
+        box-shadow: 0 0 20px #ff00ff;
+    }
+    footer {
+        background-color: #111122;
+        color: #888;
+        padding: 10px;
+        font-size: 0.9em;
+    }
+</style>
+</head>
+<body>
+    <header>Sexy Muhanji Lounge</header>
+    <nav>
+        <a href="#jokes">Jokes</a>
+        <a href="#memes">Memes</a>
+        <a href="#facts">Fun Facts</a>
+        <a href="#games">Games</a>
+    </nav>
+    <section id="jokes">
+        <h2>Jokes</h2>
+        <p>Why did the neon light get a date? It was glowing with confidence.</p>
+        <p>I told my computer I needed a break... now it won’t stop sending me Kit-Kats.</p>
+    </section>
+    <section id="memes">
+        <h2>Memes</h2>
+        <img src="https://i.imgflip.com/30zz5g.jpg" alt="Funny Meme" width="300">
+        <img src="https://i.imgflip.com/4/4t0m5.jpg" alt="Another Meme" width="300">
+    </section>
+    <section id="facts">
+        <h2>Fun Facts</h2>
+        <p>Did you know neon gas was discovered in 1898 and it glows reddish-orange?</p>
+        <p>Cyberpunk style originated from science fiction novels in the 1980s.</p>
+    </section>
+    <section id="games">
+        <h2>Games</h2>
+        <div class="game">
+            <h3>Click Counter</h3>
+            <p>Clicks: <span id="count">0</span></p>
+            <button onclick="countClicks()">Click Me!</button>
+        </div>
+    </section>
+    <footer>
+        &copy; 2025 Sexy Muhanji Lounge - All Rights Reserved
+    </footer>
+<script>
+let clicks = 0;
+function countClicks() {
+    clicks++;
+    document.getElementById('count').innerText = clicks;
+}
+</script>
+</body>
+</html>
